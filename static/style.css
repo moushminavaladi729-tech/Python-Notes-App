@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f5fb;
+    color: #252641;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 35px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    color: #6558d3;
+}
+
+header p {
+    color: #777;
+    margin-top: 8px;
+}
+
+.editor {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+textarea {
+    width: 100%;
+    height: 140px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+    font-family: inherit;
+}
+
+textarea:focus {
+    border-color: #6558d3;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#saveBtn {
+    margin-top: 15px;
+    background: #6558d3;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#saveBtn:hover {
+    background: #5044b5;
+}
+
+#saveBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.notes-section {
+    margin-top: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#noteCount {
+    color: #777;
+    font-size: 14px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.note-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000008;
+    overflow-wrap: anywhere;
+}
+
+.note-card p {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #dc4444;
+    padding: 8px 13px;
+    border-radius: 6px;
+}
+
+.empty {
+    color: #888;
+    padding: 25px 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .logo {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+}

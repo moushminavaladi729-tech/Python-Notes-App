@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes | Notes App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">✦ NoteSpace</div>
+            <p>Your thoughts, beautifully organized.</p>
+        </header>
+
+        <main>
+            <section class="editor">
+                <h2>Create a Note</h2>
+                <textarea id="noteInput" placeholder="Write your thoughts here..."></textarea>
+
+                <button id="saveBtn" onclick="saveNote()">+ Save Note</button>
+                <p id="status"></p>
+            </section>
+
+            <section class="notes-section">
+                <div class="section-heading">
+                    <h2>Your Notes</h2>
+                    <span id="noteCount">0 Notes</span>
+                </div>
+
+                <div id="notesContainer" class="notes-grid">
+                    <p class="empty">Loading notes...</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Made with ♥ using Python & Flask
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
